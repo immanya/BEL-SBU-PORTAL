@@ -1,0 +1,79 @@
+/* ============================================================================
+ * BEL SBU Project Management Portal — Motion System (Module 1)
+ * Subtle, disciplined corporate animations with strict reduced-motion support.
+ * ============================================================================ */
+
+@keyframes belFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes belShimmer {
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes belPulseDot {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(184, 50, 39, 0.55); }
+    50%      { box-shadow: 0 0 0 6px rgba(184, 50, 39, 0); }
+}
+
+.bel-animate-in {
+    animation: belFadeUp 460ms var(--bel-ease) both;
+}
+
+.bel-stagger > * {
+    animation: belFadeUp 460ms var(--bel-ease) both;
+}
+.bel-stagger > *:nth-child(1) { animation-delay: 40ms; }
+.bel-stagger > *:nth-child(2) { animation-delay: 100ms; }
+.bel-stagger > *:nth-child(3) { animation-delay: 160ms; }
+.bel-stagger > *:nth-child(4) { animation-delay: 220ms; }
+.bel-stagger > *:nth-child(5) { animation-delay: 280ms; }
+.bel-stagger > *:nth-child(6) { animation-delay: 340ms; }
+
+/* Scroll reveal (activated by IntersectionObserver in bel-app.js) */
+.bel-reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 520ms var(--bel-ease), transform 520ms var(--bel-ease);
+}
+
+.bel-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Smooth Bootstrap dropdown entrance */
+.dropdown-menu.show {
+    animation: belFadeUp 180ms var(--bel-ease) both;
+}
+
+.bel-dot-indicator.is-live {
+    animation: belPulseDot 2.2s infinite;
+}
+
+/* Accessibility: honour user reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .bel-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}

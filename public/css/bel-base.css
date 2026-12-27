@@ -1,0 +1,120 @@
+/* ============================================================================
+ * BEL SBU Project Management Portal — Base Styles (Module 1)
+ * ============================================================================ */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: var(--bel-font-sans);
+    font-size: var(--bel-fs-base);
+    line-height: 1.55;
+    color: var(--bel-text-primary);
+    background-color: var(--bel-bg);
+    margin: 0;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--bel-text-primary);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+}
+
+.bel-tabular {
+    font-variant-numeric: tabular-nums;
+}
+
+.bel-mono {
+    font-family: var(--bel-font-mono);
+    font-size: 0.9em;
+}
+
+.bel-text-muted {
+    color: var(--bel-text-muted) !important;
+}
+
+.bel-text-secondary {
+    color: var(--bel-text-secondary) !important;
+}
+
+.bel-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: var(--bel-fs-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--bel-blue-600);
+}
+
+/* Accessible keyboard focus ring */
+:focus-visible {
+    outline: 2px solid var(--bel-blue-500);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* Subtle corporate scrollbars */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #C1CFE0;
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #98ACC4;
+}
+
+/* Skip to main content link (Accessibility) */
+.bel-skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 8px;
+    z-index: 2000;
+    background: var(--bel-navy-900);
+    color: #FFFFFF;
+    padding: 0.5rem 1rem;
+    border-radius: var(--bel-radius-xs);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.bel-skip-link:focus {
+    left: 12px;
+}
+
+/* Skeleton Loader */
+.bel-skeleton {
+    position: relative;
+    overflow: hidden;
+    background: #E6EDF5;
+    border-radius: var(--bel-radius-xs);
+    min-height: 14px;
+}
+
+.bel-skeleton::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.65), transparent);
+    animation: belShimmer 1.4s infinite;
+}

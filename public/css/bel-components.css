@@ -1,0 +1,434 @@
+/* ============================================================================
+ * BEL SBU Project Management Portal — Component Styles (Module 1)
+ * ============================================================================ */
+
+/* --- Corporate Buttons --- */
+.btn-bel-primary {
+    background: linear-gradient(135deg, var(--bel-blue-600), var(--bel-navy-800));
+    border: 1px solid var(--bel-navy-800);
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: var(--bel-fs-sm);
+    padding: 0.5625rem 1.15rem;
+    border-radius: var(--bel-radius-sm);
+    box-shadow: 0 2px 6px rgba(10, 37, 64, 0.16);
+    transition: transform var(--bel-duration-fast) var(--bel-ease),
+                box-shadow var(--bel-duration-fast) var(--bel-ease),
+                filter var(--bel-duration-fast) var(--bel-ease);
+}
+
+.btn-bel-primary:hover,
+.btn-bel-primary:focus-visible {
+    color: #FFFFFF;
+    filter: brightness(1.06);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(15, 76, 156, 0.25);
+}
+
+.btn-bel-outline {
+    background: var(--bel-surface);
+    border: 1px solid var(--bel-border);
+    color: var(--bel-navy-900);
+    font-weight: 600;
+    font-size: var(--bel-fs-sm);
+    padding: 0.5625rem 1.1rem;
+    border-radius: var(--bel-radius-sm);
+    transition: all var(--bel-duration-fast) var(--bel-ease);
+}
+
+.btn-bel-outline:hover {
+    background: var(--bel-blue-50);
+    border-color: var(--bel-blue-400);
+    color: var(--bel-blue-700);
+}
+
+.btn-bel-ghost {
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--bel-text-secondary);
+    font-weight: 500;
+    font-size: var(--bel-fs-sm);
+    padding: 0.45rem 0.75rem;
+    border-radius: var(--bel-radius-sm);
+    transition: all var(--bel-duration-fast) var(--bel-ease);
+}
+
+.btn-bel-ghost:hover {
+    background: var(--bel-blue-50);
+    color: var(--bel-navy-900);
+}
+
+/* --- Corporate Card --- */
+.bel-card {
+    background: var(--bel-surface);
+    border: 1px solid var(--bel-border-soft);
+    border-radius: var(--bel-radius-md);
+    box-shadow: var(--bel-shadow-sm);
+    transition: box-shadow var(--bel-duration-base) var(--bel-ease),
+                border-color var(--bel-duration-base) var(--bel-ease),
+                transform var(--bel-duration-base) var(--bel-ease);
+}
+
+.bel-card-hover:hover {
+    box-shadow: var(--bel-shadow-md);
+    border-color: var(--bel-blue-200);
+    transform: translateY(-2px);
+}
+
+.bel-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.05rem 1.35rem;
+    border-bottom: 1px solid var(--bel-border-soft);
+    background: transparent;
+}
+
+.bel-card-title {
+    margin: 0;
+    font-size: var(--bel-fs-md);
+    font-weight: 700;
+    color: var(--bel-text-primary);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.bel-card-subtitle {
+    margin: 0.15rem 0 0;
+    font-size: var(--bel-fs-xs);
+    color: var(--bel-text-muted);
+}
+
+.bel-card-body {
+    padding: 1.35rem;
+}
+
+.bel-card-footer {
+    padding: 0.85rem 1.35rem;
+    border-top: 1px solid var(--bel-border-soft);
+    background: var(--bel-surface-alt);
+    border-radius: 0 0 var(--bel-radius-md) var(--bel-radius-md);
+}
+
+/* --- KPI Card --- */
+.bel-kpi {
+    position: relative;
+    overflow: hidden;
+    padding: 1.25rem 1.35rem;
+    border-top: 3px solid var(--bel-blue-600);
+}
+
+.bel-kpi.kpi-navy    { border-top-color: var(--bel-navy-900); }
+.bel-kpi.kpi-success { border-top-color: var(--bel-success); }
+.bel-kpi.kpi-warning { border-top-color: var(--bel-warning); }
+.bel-kpi.kpi-danger  { border-top-color: var(--bel-danger); }
+.bel-kpi.kpi-gold    { border-top-color: var(--bel-gold-500); }
+
+.bel-kpi-label {
+    font-size: var(--bel-fs-xs);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--bel-text-muted);
+    margin-bottom: 0.45rem;
+}
+
+.bel-kpi-value {
+    font-size: 1.85rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--bel-navy-900);
+    font-variant-numeric: tabular-nums;
+}
+
+.bel-kpi-meta {
+    margin-top: 0.55rem;
+    font-size: var(--bel-fs-xs);
+    color: var(--bel-text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.bel-kpi-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--bel-radius-sm);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    background: var(--bel-blue-50);
+    color: var(--bel-blue-600);
+    flex-shrink: 0;
+}
+
+.kpi-success .bel-kpi-icon { background: var(--bel-success-bg); color: var(--bel-success); }
+.kpi-warning .bel-kpi-icon { background: var(--bel-warning-bg); color: var(--bel-warning); }
+.kpi-danger  .bel-kpi-icon { background: var(--bel-danger-bg);  color: var(--bel-danger); }
+.kpi-gold    .bel-kpi-icon { background: var(--bel-gold-100);   color: var(--bel-gold-600); }
+.kpi-navy    .bel-kpi-icon { background: #E9EEF5;               color: var(--bel-navy-900); }
+
+/* --- Semantic Badges --- */
+.bel-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.25rem 0.65rem;
+    border-radius: var(--bel-radius-pill);
+    font-size: var(--bel-fs-xs);
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.bel-badge::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.bel-badge-no-dot::before { display: none; }
+
+.bel-badge-info    { background: var(--bel-info-bg);    color: var(--bel-info); }
+.bel-badge-success { background: var(--bel-success-bg); color: var(--bel-success); }
+.bel-badge-warning { background: var(--bel-warning-bg); color: var(--bel-warning); }
+.bel-badge-danger  { background: var(--bel-danger-bg);  color: var(--bel-danger); }
+.bel-badge-neutral { background: var(--bel-neutral-bg); color: var(--bel-neutral); }
+.bel-badge-navy    { background: #E8EEF5;               color: var(--bel-navy-900); }
+.bel-badge-gold    { background: var(--bel-gold-100);   color: var(--bel-gold-600); }
+
+/* --- Progress Bar --- */
+.bel-progress-wrap {
+    width: 100%;
+}
+
+.bel-progress {
+    height: 8px;
+    background: #E7EEF6;
+    border-radius: var(--bel-radius-pill);
+    overflow: hidden;
+}
+
+.bel-progress-lg { height: 10px; }
+
+.bel-progress-bar {
+    height: 100%;
+    border-radius: var(--bel-radius-pill);
+    background: linear-gradient(90deg, var(--bel-blue-500), var(--bel-navy-800));
+    width: 0%;
+    transition: width 750ms var(--bel-ease);
+}
+
+.bel-progress-bar.is-success { background: linear-gradient(90deg, #139A78, var(--bel-success)); }
+.bel-progress-bar.is-warning { background: linear-gradient(90deg, #D99A26, var(--bel-warning)); }
+.bel-progress-bar.is-danger  { background: linear-gradient(90deg, #DC4A3E, var(--bel-danger)); }
+
+/* --- Page Header --- */
+.bel-page-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.bel-page-title {
+    font-size: var(--bel-fs-2xl);
+    font-weight: 700;
+    color: var(--bel-navy-900);
+    margin: 0;
+}
+
+.bel-page-subtitle {
+    margin: 0.25rem 0 0;
+    font-size: var(--bel-fs-sm);
+    color: var(--bel-text-muted);
+}
+
+.bel-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: var(--bel-fs-xs);
+    color: var(--bel-text-muted);
+    margin-bottom: 0.45rem;
+    padding: 0;
+    list-style: none;
+}
+
+.bel-breadcrumb a {
+    color: var(--bel-text-secondary);
+    text-decoration: none;
+}
+
+.bel-breadcrumb a:hover {
+    color: var(--bel-blue-600);
+}
+
+/* --- Data Table --- */
+.bel-table-wrap {
+    overflow-x: auto;
+    border-radius: 0 0 var(--bel-radius-md) var(--bel-radius-md);
+}
+
+.bel-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: var(--bel-fs-sm);
+}
+
+.bel-table thead th {
+    background: var(--bel-surface-alt);
+    color: var(--bel-text-secondary);
+    font-size: var(--bel-fs-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.85rem 1.1rem;
+    border-bottom: 1px solid var(--bel-border);
+    white-space: nowrap;
+}
+
+.bel-table tbody td {
+    padding: 0.9rem 1.1rem;
+    border-bottom: 1px solid var(--bel-border-soft);
+    vertical-align: middle;
+    color: var(--bel-text-primary);
+}
+
+.bel-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.bel-table tbody tr {
+    transition: background-color var(--bel-duration-fast) var(--bel-ease);
+}
+
+.bel-table tbody tr:hover {
+    background-color: var(--bel-blue-50);
+}
+
+/* --- Flash Alerts --- */
+.bel-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.85rem 1.05rem;
+    border-radius: var(--bel-radius-sm);
+    border: 1px solid transparent;
+    border-left-width: 4px;
+    font-size: var(--bel-fs-sm);
+    margin-bottom: 1rem;
+}
+
+.bel-alert-info    { background: var(--bel-info-bg);    border-color: var(--bel-blue-200); border-left-color: var(--bel-info);    color: #0E3F7A; }
+.bel-alert-success { background: var(--bel-success-bg); border-color: #B4E2D6;             border-left-color: var(--bel-success); color: #095240; }
+.bel-alert-warning { background: var(--bel-warning-bg); border-color: #F6DFA8;             border-left-color: var(--bel-warning); color: #754B05; }
+.bel-alert-danger  { background: var(--bel-danger-bg);  border-color: #F5C3BF;             border-left-color: var(--bel-danger);  color: #822018; }
+
+/* --- Empty State --- */
+.bel-empty {
+    text-align: center;
+    padding: 2.75rem 1.5rem;
+}
+
+.bel-empty-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--bel-blue-50);
+    color: var(--bel-blue-600);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.65rem;
+    margin-bottom: 1rem;
+}
+
+/* --- Corporate Form Controls --- */
+.bel-form-label {
+    font-size: var(--bel-fs-xs);
+    font-weight: 700;
+    color: var(--bel-navy-900);
+    margin-bottom: 0.35rem;
+    display: block;
+}
+
+.bel-input,
+.form-control.bel-input {
+    border: 1px solid var(--bel-border);
+    border-radius: var(--bel-radius-sm);
+    padding: 0.56rem 0.85rem;
+    font-size: var(--bel-fs-sm);
+    color: var(--bel-text-primary);
+    background-color: var(--bel-surface);
+    transition: border-color var(--bel-duration-fast) var(--bel-ease),
+                box-shadow var(--bel-duration-fast) var(--bel-ease);
+}
+
+.form-select.bel-input {
+    border: 1px solid var(--bel-border);
+    border-radius: var(--bel-radius-sm);
+    padding: 0.45rem 2.25rem 0.45rem 0.85rem;
+    font-size: var(--bel-fs-sm);
+    color: var(--bel-text-primary);
+    background-color: var(--bel-surface);
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    white-space: nowrap;
+    transition: border-color var(--bel-duration-fast) var(--bel-ease),
+                box-shadow var(--bel-duration-fast) var(--bel-ease);
+}
+
+.form-select.bel-input::-ms-expand {
+    display: none;
+}
+
+.form-select.bel-input::picker-icon {
+    display: none;
+    content: "";
+}
+
+/* Guaranteed modal layering above sidebar, topbar & backdrop */
+.modal-backdrop {
+    z-index: 1050 !important;
+}
+
+.modal {
+    z-index: 1060 !important;
+}
+
+.bel-input:focus,
+.form-control.bel-input:focus,
+.form-select.bel-input:focus {
+    border-color: var(--bel-blue-500);
+    box-shadow: 0 0 0 3px rgba(30, 120, 216, 0.15);
+    outline: none;
+}
+
+/* --- Swatch Tile (for Design System preview) --- */
+.bel-swatch {
+    border-radius: var(--bel-radius-sm);
+    overflow: hidden;
+    border: 1px solid var(--bel-border-soft);
+    background: var(--bel-surface);
+}
+
+.bel-swatch-color {
+    height: 56px;
+}
+
+.bel-swatch-meta {
+    padding: 0.55rem 0.7rem;
+    font-size: var(--bel-fs-xs);
+}

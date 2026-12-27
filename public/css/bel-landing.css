@@ -1,0 +1,293 @@
+/* ============================================================================
+ * BEL SBU Project Management Portal — Landing & Auth Styles (Modules 2 & 3)
+ * ============================================================================ */
+
+/* --- Module 2: Public Navbar --- */
+.bel-pub-navbar {
+    padding: 0.7rem 0;
+}
+
+.bel-pub-navlink {
+    font-size: var(--bel-fs-sm);
+    font-weight: 600;
+    color: var(--bel-text-secondary);
+    text-decoration: none;
+    padding: 0.45rem 0.75rem;
+    border-radius: var(--bel-radius-xs);
+    transition: all var(--bel-duration-fast) var(--bel-ease);
+}
+
+.bel-pub-navlink:hover,
+.bel-pub-navlink.active {
+    color: var(--bel-blue-700);
+    background: var(--bel-blue-50);
+}
+
+/* --- Module 2: Hero Section --- */
+.bel-hero {
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(circle at 82% 24%, rgba(30, 120, 216, 0.34), transparent 46%),
+                radial-gradient(circle at 12% 85%, rgba(200, 155, 60, 0.14), transparent 36%),
+                linear-gradient(140deg, var(--bel-navy-950) 0%, var(--bel-navy-900) 58%, #103560 100%);
+    color: #FFFFFF;
+    padding: 4.5rem 0 4.25rem;
+    border-bottom: 3px solid var(--bel-gold-500);
+}
+
+.bel-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 48px 48px;
+    pointer-events: none;
+}
+
+.bel-hero-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: var(--bel-radius-pill);
+    background: rgba(30, 120, 216, 0.22);
+    border: 1px solid rgba(147, 197, 253, 0.35);
+    color: #DBEAFE;
+    font-size: var(--bel-fs-xs);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.bel-hero-title {
+    font-size: clamp(2rem, 4vw, 3.15rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.12;
+    color: #FFFFFF;
+    margin: 1rem 0 1.15rem;
+}
+
+.bel-hero-title span {
+    background: linear-gradient(90deg, #93C5FD, #FDE68A);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.bel-hero-lead {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    color: rgba(219, 234, 254, 0.88);
+    max-width: 560px;
+}
+
+.bel-btn-gold {
+    background: linear-gradient(135deg, #D4AA4C, #B08328);
+    border: 1px solid #B08328;
+    color: #051529;
+    font-weight: 700;
+    font-size: var(--bel-fs-sm);
+    padding: 0.65rem 1.35rem;
+    border-radius: var(--bel-radius-sm);
+    box-shadow: 0 6px 18px rgba(200, 155, 60, 0.28);
+    transition: transform var(--bel-duration-fast) var(--bel-ease), filter var(--bel-duration-fast) var(--bel-ease);
+}
+
+.bel-btn-gold:hover {
+    color: #051529;
+    filter: brightness(1.06);
+    transform: translateY(-2px);
+}
+
+.bel-btn-hero-ghost {
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: var(--bel-fs-sm);
+    padding: 0.65rem 1.3rem;
+    border-radius: var(--bel-radius-sm);
+    transition: all var(--bel-duration-fast) var(--bel-ease);
+}
+
+.bel-btn-hero-ghost:hover {
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.45);
+    color: #FFFFFF;
+}
+
+.bel-hero-stat {
+    padding: 0.85rem 1rem;
+    border-radius: var(--bel-radius-sm);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(4px);
+}
+
+.bel-hero-visual {
+    filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.35));
+    max-width: 100%;
+    height: auto;
+}
+
+/* --- Landing Section Shells --- */
+.bel-section {
+    padding: 4.25rem 0;
+}
+
+.bel-section-muted {
+    background: var(--bel-bg);
+    border-top: 1px solid var(--bel-border-soft);
+    border-bottom: 1px solid var(--bel-border-soft);
+}
+
+.bel-section-navy {
+    background: linear-gradient(155deg, var(--bel-navy-950), var(--bel-navy-900));
+    color: #FFFFFF;
+}
+
+/* --- SBU Overview Card --- */
+.bel-sbu-card {
+    height: 100%;
+    padding: 1.4rem;
+    position: relative;
+    overflow: hidden;
+    border-top: 3px solid var(--bel-blue-600);
+}
+
+.bel-sbu-card.is-configurable {
+    border-top-color: var(--bel-gold-500);
+}
+
+.bel-sbu-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: var(--bel-blue-50);
+    color: var(--bel-blue-700);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    margin-bottom: 1rem;
+}
+
+.bel-sbu-card.is-configurable .bel-sbu-icon {
+    background: var(--bel-gold-100);
+    color: var(--bel-gold-600);
+}
+
+/* --- Feature Icon Tile --- */
+.bel-feature-tile {
+    padding: 1.45rem;
+    height: 100%;
+}
+
+.bel-feature-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: var(--bel-radius-sm);
+    background: linear-gradient(135deg, var(--bel-navy-900), var(--bel-blue-600));
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    margin-bottom: 0.9rem;
+}
+
+/* --- Security Checklist Tile (Dark Navy Band) --- */
+.bel-sec-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(147, 197, 253, 0.16);
+    border-radius: var(--bel-radius-md);
+    padding: 1.25rem;
+    height: 100%;
+    transition: background var(--bel-duration-fast) var(--bel-ease), border-color var(--bel-duration-fast) var(--bel-ease);
+}
+
+.bel-sec-card:hover {
+    background: rgba(255, 255, 255, 0.09);
+    border-color: rgba(200, 155, 60, 0.48);
+}
+
+/* --- Module 3: Password Strength Meter & Auth Polish --- */
+.bel-strength-meter {
+    height: 6px;
+    background: #E7EEF6;
+    border-radius: var(--bel-radius-pill);
+    overflow: hidden;
+}
+
+.bel-strength-bar {
+    height: 100%;
+    width: 0%;
+    transition: width 240ms var(--bel-ease), background-color 240ms var(--bel-ease);
+    background: var(--bel-danger);
+}
+
+.bel-rule-list {
+    list-style: none;
+    padding: 0;
+    margin: 0.65rem 0 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem 0.75rem;
+    font-size: var(--bel-fs-xs);
+    color: var(--bel-text-muted);
+}
+
+.bel-rule-list li.is-pass {
+    color: var(--bel-success);
+    font-weight: 600;
+}
+
+.bel-auth-feature {
+    display: flex;
+    gap: 0.85rem;
+    align-items: flex-start;
+    padding: 0.75rem 0.9rem;
+    border-radius: var(--bel-radius-sm);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.bel-auth-brand-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* --- Topbar refined quick-search hint (Module 1 polish) --- */
+.bel-topbar-search {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--bel-bg);
+    border: 1px solid var(--bel-border-soft);
+    border-radius: var(--bel-radius-pill);
+    padding: 0.32rem 0.85rem;
+    font-size: var(--bel-fs-xs);
+    color: var(--bel-text-muted);
+    min-width: 210px;
+}
+
+.bel-topbar-search kbd {
+    margin-left: auto;
+    background: #FFFFFF;
+    color: var(--bel-text-secondary);
+    border: 1px solid var(--bel-border);
+    border-radius: 4px;
+    padding: 0.05rem 0.35rem;
+    font-size: 0.68rem;
+}
+
+@media (max-width: 991.98px) {
+    .bel-hero {
+        padding: 3rem 0;
+    }
+    .bel-rule-list {
+        grid-template-columns: 1fr;
+    }
+}
