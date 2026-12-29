@@ -1,0 +1,83 @@
+/* BEL SBU Portal (Ghaziabad Unit) — Base, Typography & Utilities */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--bel-font-sans);
+    font-size: 14.5px;
+    line-height: 1.5;
+    color: var(--bel-text-primary);
+    background-color: var(--bel-bg);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--bel-navy-900);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.bel-mono {
+    font-family: var(--bel-font-mono);
+    font-size: 0.85em;
+    font-variant-numeric: tabular-nums;
+}
+
+.bel-text-muted { color: var(--bel-text-muted) !important; }
+.bel-text-secondary { color: var(--bel-text-secondary) !important; }
+.bel-text-cerulean { color: var(--bel-cerulean-dark) !important; }
+
+/* Corporate top utility strip (matches BEL PSU header rhythm) */
+.bel-utility-strip {
+    background-color: var(--bel-navy-900);
+    color: #DCE7F3;
+    font-size: 12px;
+    padding: 6px 0;
+    border-bottom: 2px solid var(--bel-cerulean);
+}
+.bel-utility-strip a {
+    color: #DCE7F3;
+    text-decoration: none;
+}
+.bel-utility-strip a:hover { color: #FFFFFF; }
+
+.bel-cerulean-rule {
+    height: 3px;
+    background-color: var(--bel-cerulean);
+    width: 100%;
+}
+
+/* Crisp corporate navbar */
+.bel-public-nav {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid var(--bel-border);
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+.bel-public-nav .nav-link {
+    color: var(--bel-text-primary);
+    font-weight: 500;
+    font-size: 14px;
+    padding: 8px 14px !important;
+    border-radius: var(--bel-radius-sm);
+}
+.bel-public-nav .nav-link:hover {
+    color: var(--bel-cerulean-dark);
+    background-color: var(--bel-cerulean-soft);
+}
+
+/* Minimalist accessibility focus ring */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid var(--bel-cerulean);
+    outline-offset: 2px;
+}
+
+/* Respect reduced motion strictly */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

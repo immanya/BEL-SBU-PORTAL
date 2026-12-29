@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" width="600" height="460" role="img" aria-label="BEL Strategic Business Units Defence Radar Network Graphic">
+  <defs>
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E78D8" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#0F4C9C" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#051529" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#1565C0" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D2D52" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#061A33" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C89B3C" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer subtle blueprint frame -->
+  <rect x="8" y="8" width="584" height="444" rx="22" fill="url(#panelGrad)" stroke="rgba(147,197,253,0.22)" stroke-width="1.5"/>
+
+  <!-- Technical grid -->
+  <g stroke="rgba(147,197,253,0.08)" stroke-width="1">
+    <line x1="60" y1="8" x2="60" y2="452"/>
+    <line x1="120" y1="8" x2="120" y2="452"/>
+    <line x1="180" y1="8" x2="180" y2="452"/>
+    <line x1="240" y1="8" x2="240" y2="452"/>
+    <line x1="300" y1="8" x2="300" y2="452"/>
+    <line x1="360" y1="8" x2="360" y2="452"/>
+    <line x1="420" y1="8" x2="420" y2="452"/>
+    <line x1="480" y1="8" x2="480" y2="452"/>
+    <line x1="540" y1="8" x2="540" y2="452"/>
+    <line x1="8" y1="68" x2="592" y2="68"/>
+    <line x1="8" y1="128" x2="592" y2="128"/>
+    <line x1="8" y1="188" x2="592" y2="188"/>
+    <line x1="8" y1="248" x2="592" y2="248"/>
+    <line x1="8" y1="308" x2="592" y2="308"/>
+    <line x1="8" y1="368" x2="592" y2="368"/>
+  </g>
+
+  <!-- Central Radar Glow & Rings -->
+  <circle cx="300" cy="230" r="185" fill="url(#radarGlow)"/>
+  <circle cx="300" cy="230" r="158" fill="none" stroke="rgba(147,197,253,0.18)" stroke-width="1" stroke-dasharray="4 6"/>
+  <circle cx="300" cy="230" r="122" fill="none" stroke="rgba(147,197,253,0.24)" stroke-width="1.2"/>
+  <circle cx="300" cy="230" r="82" fill="none" stroke="rgba(96,165,250,0.34)" stroke-width="1.2"/>
+  <circle cx="300" cy="230" r="42" fill="none" stroke="rgba(200,155,60,0.45)" stroke-width="1.4"/>
+
+  <!-- Crosshairs -->
+  <line x1="125" y1="230" x2="475" y2="230" stroke="rgba(147,197,253,0.18)" stroke-width="1"/>
+  <line x1="300" y1="55" x2="300" y2="405" stroke="rgba(147,197,253,0.18)" stroke-width="1"/>
+
+  <!-- Radar Sweep Sector -->
+  <path d="M300,230 L300,72 A158,158 0 0,1 436,151 Z" fill="url(#sweepGrad)"/>
+  <line x1="300" y1="230" x2="436" y2="151" stroke="#C89B3C" stroke-width="2" stroke-opacity="0.9"/>
+
+  <!-- Connecting Telemetry Lines to 6 SBU Nodes -->
+  <g stroke="url(#goldLine)" stroke-width="1.4" stroke-opacity="0.65">
+    <line x1="300" y1="230" x2="180" y2="122"/>
+    <line x1="300" y1="230" x2="424" y2="118"/>
+    <line x1="300" y1="230" x2="462" y2="256"/>
+    <line x1="300" y1="230" x2="394" y2="362"/>
+    <line x1="300" y1="230" x2="188" y2="352"/>
+    <line x1="300" y1="230" x2="132" y2="246"/>
+  </g>
+
+  <!-- Central Core Hub -->
+  <circle cx="300" cy="230" r="22" fill="#0F4C9C" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="300" cy="230" r="7" fill="#C89B3C"/>
+  <text x="300" y="268" text-anchor="middle" fill="#DBEAFE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">BEL INTRANET CORE</text>
+
+  <!-- 6 SBU Nodes -->
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="600" font-size="11">
+    <!-- Radar -->
+    <circle cx="180" cy="122" r="9" fill="#1E78D8" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="82" y="96" width="84" height="24" rx="6" fill="#0A2540" stroke="rgba(96,165,250,0.45)"/>
+    <text x="124" y="112" text-anchor="middle" fill="#FFFFFF">RADAR</text>
+
+    <!-- Antenna -->
+    <circle cx="424" cy="118" r="9" fill="#1E78D8" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="438" y="92" width="96" height="24" rx="6" fill="#0A2540" stroke="rgba(96,165,250,0.45)"/>
+    <text x="486" y="108" text-anchor="middle" fill="#FFFFFF">ANTENNA</text>
+
+    <!-- Train & Metro -->
+    <circle cx="462" cy="256" r="9" fill="#1E78D8" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="432" y="272" width="128" height="24" rx="6" fill="#0A2540" stroke="rgba(96,165,250,0.45)"/>
+    <text x="496" y="288" text-anchor="middle" fill="#FFFFFF">TRAIN &amp; METRO</text>
+
+    <!-- SBU-3 -->
+    <circle cx="394" cy="362" r="8" fill="#C89B3C" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="408" y="350" width="76" height="24" rx="6" fill="#0A2540" stroke="rgba(200,155,60,0.55)"/>
+    <text x="446" y="366" text-anchor="middle" fill="#FDE68A">SBU-3</text>
+
+    <!-- SBU-4 -->
+    <circle cx="188" cy="352" r="8" fill="#C89B3C" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="102" y="340" width="76" height="24" rx="6" fill="#0A2540" stroke="rgba(200,155,60,0.55)"/>
+    <text x="140" y="356" text-anchor="middle" fill="#FDE68A">SBU-4</text>
+
+    <!-- SBU-5 -->
+    <circle cx="132" cy="246" r="8" fill="#C89B3C" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="44" y="234" width="76" height="24" rx="6" fill="#0A2540" stroke="rgba(200,155,60,0.55)"/>
+    <text x="82" y="250" text-anchor="middle" fill="#FDE68A">SBU-5</text>
+  </g>
+
+  <!-- Corner HUD status chips -->
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">
+    <rect x="24" y="24" width="136" height="26" rx="13" fill="rgba(14,124,97,0.28)" stroke="rgba(52,211,153,0.45)"/>
+    <circle cx="38" cy="37" r="4" fill="#34D399"/>
+    <text x="49" y="41" fill="#A7F3D0" letter-spacing="0.4">OFFLINE LAN READY</text>
+
+    <rect x="436" y="24" width="140" height="26" rx="13" fill="rgba(30,120,216,0.24)" stroke="rgba(96,165,250,0.4)"/>
+    <text x="506" y="41" text-anchor="middle" fill="#BFDBFE" letter-spacing="0.4">RBAC • 5 ROLES</text>
+
+    <rect x="24" y="410" width="210" height="26" rx="6" fill="rgba(5,21,41,0.75)" stroke="rgba(147,197,253,0.2)"/>
+    <text x="36" y="427" fill="#93C5FD" letter-spacing="0.6">UNIT: GHAZIABAD • 6 SBUs ACTIVE</text>
+
+    <rect x="410" y="410" width="166" height="26" rx="6" fill="rgba(5,21,41,0.75)" stroke="rgba(200,155,60,0.3)"/>
+    <text x="493" y="427" text-anchor="middle" fill="#FDE68A" letter-spacing="0.5">ZERO EXTERNAL CLOUD</text>
+  </g>
+</svg>

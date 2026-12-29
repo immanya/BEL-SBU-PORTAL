@@ -1,0 +1,68 @@
+# BEL SBU Portal v2 (Laravel 13 + PHP 8.3 + Apache) — Vercel Container Image
+FROM php:8.3-apache
+
+# System deps & PHP extensions (PostgreSQL for Neon + gd/zip/mbstring/opcache/intl)
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        git \
+        unzip \
+        libpq-dev \
+        libzip-dev \
+        libpng-dev \
+        libjpeg62-turbo-dev \
+        libfreetype6-dev \
+        libonig-dev \
+        libicu-dev \
+    && docker-php-ext-configure gd --with-freetype --with-jpeg \
+    && docker-php-ext-install -j"$(nproc)" \
+        pdo \
+        pdo_pgsql \
+        pgsql \
+        mbstring \
+        zip \
+        gd \
+        intl \
+        bcmath \
+        opcache \
+    && a2enmod rewrite headers expires \
+    && rm -rf /var/lib/apt/lists/*
+
+# Production PHP/OPcache & Apache settings
+RUN { \
+        echo 'opcache.enable=1'; \
+        echo 'opcache.memory_consumption=128'; \
+        echo 'opcache.interned_strings_buffer=16'; \
+        echo 'opcache.max_accelerated_files=10000'; \
+        echo 'opcache.validate_timestamps=0'; \
+        echo 'upload_max_filesize=12M'; \
+        echo 'post_max_size=14M'; \
+        echo 'expose_php=Off'; \
+    } > /usr/local/etc/php/conf.d/bel-production.ini \
+    && echo "ServerName localhost" >> /etc/apache2/apache2.conf
+
+COPY docker/apache-vhost.conf /etc/apache2/sites-available/000-default.conf
+
+# Install Composer 2
+COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
+
+WORKDIR /var/www/html
+
+# Layer-cached Composer dependency installation (no dev deps)
+COPY composer.json composer.lock ./
+ENV COMPOSER_ALLOW_SUPERUSER=1
+RUN composer install --no-dev --no-interaction --prefer-dist --no-scripts --no-autoloader
+
+# Copy application source (note: public/vendor IS included; root /vendor excluded via .dockerignore)
+COPY . .
+
+# Finish Composer autoloader & Laravel package discovery
+RUN composer dump-autoload --optimize --no-dev --no-interaction \
+    && mkdir -p storage/app/private storage/framework/cache/data storage/framework/sessions storage/framework/views storage/logs bootstrap/cache \
+    && php artisan package:discover --ansi \
+    && chown -R www-data:www-data storage bootstrap/cache \
+    && chmod -R ug+rwX storage bootstrap/cache
+
+COPY docker/docker-entrypoint.sh /usr/local/bin/bel-entrypoint.sh
+RUN sed -i 's/\r$//' /usr/local/bin/bel-entrypoint.sh && chmod +x /usr/local/bin/bel-entrypoint.sh
+
+EXPOSE 80
+ENTRYPOINT ["/usr/local/bin/bel-entrypoint.sh"]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="BEL Portal Placeholder Emblem">
+  <rect x="2" y="2" width="60" height="60" rx="6" fill="#FFFFFF" stroke="#004B87" stroke-width="2.5"/>
+  <rect x="2" y="2" width="60" height="9" rx="3" fill="#004B87"/>
+  <rect x="2" y="11" width="60" height="3" fill="#00AEEF"/>
+  <circle cx="32" cy="38" r="16" fill="#F2F6FA" stroke="#004B87" stroke-width="1.8"/>
+  <circle cx="32" cy="38" r="9" fill="none" stroke="#00AEEF" stroke-width="1.5" stroke-dasharray="3 2.5"/>
+  <line x1="32" y1="38" x2="43" y2="27" stroke="#004B87" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="32" cy="38" r="3" fill="#00AEEF"/>
+</svg>

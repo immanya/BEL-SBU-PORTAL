@@ -1,0 +1,376 @@
+/* ============================================================================
+ * BEL SBU Portal (Ghaziabad Unit) — Calm Airy PSU Website Tone & Layout
+ * Soft off-white utility strip -> Pure white masthead -> Royal blue navbar
+ * -> Calm slate-blue hero -> Light #F6F8FA ground -> Charcoal footer
+ * ============================================================================ */
+
+/* 1. Top Utility Strip — soft calm off-white (classic Indian PSU look) */
+.bel-utility-strip {
+    background-color: #F1F5F9;
+    color: #334155;
+    font-size: 11.5px;
+    padding: 5px 0;
+    border-bottom: 1px solid #E2E8F0;
+}
+.bel-utility-strip strong { color: #0F243D; }
+.bel-utility-strip a { color: #334155; text-decoration: none; }
+.bel-utility-strip a:hover { color: #004B87; text-decoration: underline; }
+.bel-utility-strip span[style*="#B8CBE0"] { color: #64748B !important; }
+.bel-font-btn {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    color: #1E293B;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 1px 6px;
+    border-radius: 2px;
+    line-height: 1.4;
+    cursor: pointer;
+}
+.bel-font-btn:hover, .bel-font-btn.active {
+    background-color: #004B87;
+    border-color: #004B87;
+    color: #FFFFFF;
+}
+
+/* 2. Generous Pure White Corporate Masthead */
+.bel-masthead {
+    background-color: #FFFFFF;
+    padding: 16px 0;
+}
+.bel-masthead-brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    text-decoration: none;
+    color: #16293D;
+}
+.bel-masthead-title {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: #004B87;
+    line-height: 1.1;
+}
+.bel-masthead-sub {
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #5C6F82;
+    margin-top: 3px;
+}
+.bel-masthead-unit {
+    text-align: right;
+    font-size: 12.5px;
+    color: #4B5B6B;
+    line-height: 1.38;
+}
+.bel-masthead-unit strong { color: #16293D; }
+
+/* 3. Calm Institutional Royal Blue Horizontal Navbar */
+.bel-horizontal-nav {
+    background-color: #004B87;
+    border-bottom: 2px solid #00AEEF;
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    padding: 0;
+}
+.bel-horizontal-nav .navbar-nav { gap: 0; }
+.bel-horizontal-nav .nav-link {
+    color: #F0F6FC !important;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    padding: 11px 15px !important;
+    border-bottom: 3px solid transparent;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.bel-horizontal-nav .nav-link:hover,
+.bel-horizontal-nav .nav-link:focus,
+.bel-horizontal-nav .nav-link.active {
+    background-color: #003A6A;
+    color: #FFFFFF !important;
+    border-bottom-color: #00AEEF;
+}
+.bel-horizontal-nav .nav-link i { opacity: 0.88; font-size: 13.5px; }
+.bel-horizontal-nav .dropdown-menu {
+    border-radius: 3px;
+    border: 1px solid #DCE4EC;
+    box-shadow: 0 6px 18px rgba(17, 29, 43, 0.09);
+    margin-top: 0;
+    padding: 4px 0;
+}
+.bel-horizontal-nav .dropdown-item { font-size: 13px; padding: 8px 16px; color: #1B2A38; }
+.bel-horizontal-nav .dropdown-item:hover,
+.bel-horizontal-nav .dropdown-item.active {
+    background-color: #EEF6FC;
+    color: #004B87;
+    font-weight: 600;
+}
+.bel-nav-count {
+    background-color: #B91C1C;
+    color: #FFFFFF;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 999px;
+}
+.bel-nav-count.is-blue { background-color: #FEF3C7; color: #78350F; }
+.bel-navbar-toggler {
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    padding: 4px 10px;
+    margin: 6px 0;
+    color: #FFFFFF;
+    background: transparent;
+    border-radius: 2px;
+}
+
+/* 4. Soft Breadcrumb Strip */
+.bel-breadcrumb-bar {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E2E8F0;
+    padding: 9px 0;
+    font-size: 12.5px;
+    color: #64748B;
+}
+.bel-breadcrumb-bar a { color: #004B87; text-decoration: none; font-weight: 500; }
+.bel-breadcrumb-bar a:hover { text-decoration: underline; }
+
+/* 5. Main Ground */
+.bel-portal-main {
+    min-height: calc(100vh - 300px);
+    padding: 24px 0 40px;
+    background-color: #F6F8FA;
+}
+
+/* 6. Calm Executive Section Headings */
+.bel-section-heading {
+    font-size: 18.5px;
+    font-weight: 700;
+    color: #16293D;
+    padding-bottom: 8px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid #E2E8F0;
+    position: relative;
+}
+.bel-section-heading::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 52px;
+    height: 2px;
+    background-color: #00AEEF;
+}
+
+/* 7. Restrained Corporate Hero Slides (less saturated, timeless tone) */
+.bel-unit-banner,
+.bel-carousel-slide {
+    background: linear-gradient(108deg, #0E2B47 0%, #164066 58%, #1C5482 100%);
+    color: #FFFFFF;
+    padding: 44px 0;
+    min-height: 242px;
+    display: flex;
+    align-items: center;
+}
+.bel-carousel-slide.is-slate {
+    background: linear-gradient(108deg, #172A3A 0%, #203F5A 58%, #255070 100%);
+}
+.bel-unit-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #93D7F5;
+    margin-bottom: 8px;
+}
+
+/* 8. Airy Quick-Access Icon Bar */
+.bel-quick-strip {
+    background: #FFFFFF;
+    border-bottom: 1px solid #E2E8F0;
+}
+.bel-quick-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 18px 10px;
+    text-decoration: none;
+    color: #1E2E3E;
+    font-size: 12.5px;
+    font-weight: 500;
+    border-right: 1px solid #EEF2F6;
+    text-align: center;
+    height: 100%;
+    transition: background-color 140ms ease, color 140ms ease;
+}
+.bel-quick-tile i { font-size: 20px; color: #004B87; }
+.bel-quick-tile:hover { background-color: #F4F9FC; color: #004B87; }
+.bel-quick-tile:hover i { color: #00AEEF; }
+
+/* 9. Calm Notice Strip */
+.bel-ticker-bar {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-left: 3px solid #004B87;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+    font-size: 13px;
+    color: #334155;
+    border-radius: 3px;
+}
+.bel-ticker-label {
+    background: #EEF6FC;
+    color: #004B87;
+    border: 1px solid #CBE0F2;
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 2px 8px;
+    border-radius: 2px;
+    white-space: nowrap;
+}
+
+/* 10. Right-Column Quick Links (muted hairline) */
+.bel-quick-box {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+.bel-quick-box-head {
+    background-color: #F2F6FA;
+    color: #16293D;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 10px 14px;
+    border-bottom: 1px solid #E2E8F0;
+    border-left: 3px solid #004B87;
+}
+.bel-quick-list { list-style: none; margin: 0; padding: 0; }
+.bel-quick-list li { border-bottom: 1px solid #F1F5F9; }
+.bel-quick-list li:last-child { border-bottom: 0; }
+.bel-quick-list a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    font-size: 13px;
+    color: #243647;
+    text-decoration: none;
+}
+.bel-quick-list a:hover { background-color: #F4F9FC; color: #004B87; }
+
+/* 11. SBU Card (clean hairline, understated) */
+.bel-sbu-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 4px;
+    padding: 18px;
+    height: 100%;
+    transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+.bel-sbu-card:hover { border-color: #93C5DF; box-shadow: 0 3px 10px rgba(17, 29, 43, 0.05); }
+
+/* 12. Auth Card (clean airy light grey/white) */
+.bel-auth-wrapper { min-height: 100vh; display: flex; flex-direction: column; background-color: #F6F8FA; }
+.bel-auth-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    max-width: 1040px;
+    width: 100%;
+    border: 1px solid #DCE4EC;
+    border-top: 3px solid #004B87;
+    border-radius: 4px;
+    overflow: hidden;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 16px rgba(17, 29, 43, 0.05);
+}
+.bel-auth-brand {
+    background: #F8FAFC;
+    color: #1B2A38;
+    padding: 34px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: 1px solid #E2E8F0;
+}
+.bel-auth-brand h1, .bel-auth-brand .text-white { color: #16293D !important; }
+.bel-auth-brand p, .bel-auth-brand div[style*="color: #C7D7E8"], .bel-auth-brand div[style*="color: #B6C9DE"] { color: #4B5B6B !important; }
+.bel-auth-brand .border-white { border-color: #E2E8F0 !important; }
+.bel-auth-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1px solid #E2E8F0;
+    background: #FFFFFF;
+    border-left: 3px solid #00AEEF;
+    border-radius: 2px;
+}
+.bel-auth-form-pane { padding: 34px 36px; display: flex; flex-direction: column; justify-content: center; background: #FFFFFF; }
+@media (max-width: 900px) {
+    .bel-auth-grid { grid-template-columns: 1fr; }
+    .bel-auth-brand { padding: 22px 20px; border-right: 0; border-bottom: 1px solid #E2E8F0; }
+    .bel-auth-form-pane { padding: 22px 20px; }
+    .bel-masthead-unit { text-align: left; margin-top: 8px; }
+}
+
+/* 13. Calm Charcoal-Slate PSU Footer */
+.bel-corporate-footer {
+    background-color: #1A2636;
+    color: #C8D3DF;
+    border-top: 2px solid #00AEEF;
+    padding: 34px 0 22px;
+    font-size: 13px;
+}
+.bel-corporate-footer h6 {
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #00AEEF;
+    display: inline-block;
+}
+.bel-corporate-footer a { color: #B8C9DA; text-decoration: none; }
+.bel-corporate-footer a:hover { color: #FFFFFF; text-decoration: underline; }
+.bel-footer-bottom {
+    background-color: #131D29;
+    color: #93A5B8;
+    font-size: 11.5px;
+    padding: 11px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Calm table override */
+.bel-table thead th {
+    background-color: #F2F6FA !important;
+    color: #16293D !important;
+    border-bottom: 1px solid #CFDCE8 !important;
+}
+
+/* Accessibility text scaling */
+html.bel-fs-sm, html.bel-fs-sm body { font-size: 13px; }
+html.bel-fs-lg, html.bel-fs-lg body { font-size: 16.5px; }
+
+@media (max-width: 991.98px) {
+    .bel-horizontal-nav .nav-link { border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+}
+
+#pwdRules li.is-pass { color: var(--bel-success) !important; font-weight: 600; }
